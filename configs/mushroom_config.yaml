@@ -1,7 +1,7 @@
 name: "garden"
 
 trainer:
-  output_path: "/home/linzhuo/clz/log/garden"
+  output_path: "/mnt/e/hlk/work/3dgs/FDS/log/garden"
   max_steps: 30000
   val_interval: 5000
   training: True
@@ -73,7 +73,7 @@ trainer:
     batch_size: 1
     num_workers: 0
     dataset:
-      data_path: "/home/linzhuo/gj/data/garden"
+      data_path: "/mnt/e/hlk/work/3dgs/data/mushroom/activity"
       cached_observed_data: ${trainer.training}
       scale: 1.0
       white_bg: False
@@ -98,5 +98,5 @@ trainer:
         voxel_size: 0.01
         sdf_truc: 0.08
         total_points: 20_000_000
-        gt_mesh_path: "/NASdata/clz/data/mushroom/vr_room"
+        gt_mesh_path: "/mnt/e/hlk/work/3dgs/data/mushroom/vr_room"
         cut: True

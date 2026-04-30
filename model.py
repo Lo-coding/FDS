@@ -77,7 +77,7 @@ class FDSGaussianModel(BaseModel):
         normal_loss_weight: float = 0.25
         occlusion_threshold: float = 0.08
         render_normal_loss_weight: float = 0.2
-        raft_path: str = "/NASdata/clz/pretrained_weights/Tartan-C-T-TSKH432x960-M.pth"
+        raft_path: str = "/mnt/e/hlk/work/3dgs/data/mushroom/pretrained_weights/Tartan-C-T-TSKH432x960-M.pth"
         raft_downsample_ratio: float =  0.5
         dist_loss_weight: float = 0.0
     cfg: Config

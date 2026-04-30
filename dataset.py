@@ -626,7 +626,7 @@ class MushRoomDataset(ColmapDataset):
         point_cloud : dict
             The point cloud for the gaussian model.
         """
-        points3d_bin_path = self.long_data_dir / Path("points3D.bin")
+        points3d_bin_path = self.long_data_dir / Path("sparse/0/points3D.bin")
         point_cloud = PointsPrior()
         positions, colors = read_3D_points_binary(points3d_bin_path)
         normals = np.zeros_like(positions)

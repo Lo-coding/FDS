@@ -402,7 +402,7 @@ class GaussianExtractor(object):
 class TDGSMeshExporter(MetricExporter):
     @dataclass
     class Config(MetricExporter.Config):
-        gt_mesh_path: str = "/NASdata/clz/data/mushroom/vr_room"
+        gt_mesh_path: str = "/mnt/e/hlk/work/3dgs/data/mushroom/vr_room"
         cut: bool = True
         
     cfg: Config
